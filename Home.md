@@ -1,1 +1,1 @@
-Welcome to the trivecoincore wiki!
+Welcome to the Trivechain wiki!
